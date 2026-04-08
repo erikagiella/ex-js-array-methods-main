@@ -7,3 +7,11 @@ const posts = [
 
 // Crea un nuovo array coi nomi di tutti gli autori
 // Risultato: ['Marco', 'Luca', 'Fabrizio', 'Enrico']
+
+//Utilizzo il metodo map
+const authors = posts.map((post) => {
+  return post.author;
+})
+
+//verifico in console
+console.log(authors);
