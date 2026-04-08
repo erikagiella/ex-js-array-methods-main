@@ -19,7 +19,11 @@ const zucchine = [
 const zucchineLunghe = zucchine.filter((zucchina) => {
   return zucchina.length > 15;
 })
-
+//filtro le zucchine più corte in altro array
 const zucchineCorte = zucchine.filter((zucchina) => {
   return zucchina.length <= 15;
 })
+
+//verifico in console
+console.log(zucchineLunghe);
+console.log(zucchineCorte);

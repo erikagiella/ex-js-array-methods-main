@@ -21,3 +21,8 @@ const students = [
 
 // Recupera i dati dello studente con id 2
 // Risultato: { id: 2, name: 'Mario Banfi', age: 34, class: '4A' }
+// Utilizzo il metodo find
+const id2 = students.find(student => student.id === 2);
+// verificon in console 
+console.log(id2);
+
