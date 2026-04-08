@@ -21,3 +21,8 @@ const students = [
 
 // Recupera la classe dello studente 'Marco Lanci'
 // Risultato: '3C'
+
+// Utilizzo find
+const studentML = students.find(student => student.name === 'Marco Lanci');
+//verifico in console
+console.log(studentML.class);
